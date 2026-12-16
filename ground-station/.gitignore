@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+models/*.engine
+models/*.pt
+models/*.onnx
+firmware/esp32cam_stream/secrets.h
+logs/
